@@ -20,8 +20,10 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install flask
+          cd projects/project-01-dockerizing-an-app
+          pip install -r requirements.txt
 
       - name: Verify Flask imports
         run: |
+          cd projects/project-01-dockerizing-an-app
           python -c "from flask import Flask; print('Flask import successful')"
